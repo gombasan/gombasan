@@ -3,7 +3,7 @@
 네트워크 엔지니어로 커리어를 시작해, 지금은 **Java와 Spring Boot로 B2B 물류 플랫폼과 IoT 모니터링 시스템을 개발하고 운영합니다.**
 
 
-[포트폴리오](https://immediate-shrine-afc.notion.site/b9e7074605f24c22bbaf8e0377e5cc2f) · [벨로그](https://velog.io/@gombasan)
+[포트폴리오](https://gombasan.github.io) · [벨로그](https://velog.io/@gombasan)
 
 
 ## 기술
